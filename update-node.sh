@@ -2,8 +2,8 @@ echo "Deleting old node binaries and version info."
 rm -f assets/node/moonblokz_node_*
 rm assets/node/version.json
 echo "Copying new node binaries and version info."
-cp ../moonblokz-radio-lib/examples/moonblokz-radio-embedded-test/versioninfo/node/moonblokz_node_* assets/node/
-cp ../moonblokz-radio-lib/examples/moonblokz-radio-embedded-test/versioninfo/node/version.json assets/node/
+cp ../moonblokz/crates/moonblokz-radio-lib/examples/moonblokz-radio-embedded-test/versioninfo/node/moonblokz_node_* assets/node/
+cp ../moonblokz/crates/moonblokz-radio-lib/examples/moonblokz-radio-embedded-test/versioninfo/node/version.json assets/node/
 # Verify version.json exists
 if [ ! -f "assets/node/version.json" ]; then
     echo "Error: version.json not found in assets/node. Skipping deployment."
